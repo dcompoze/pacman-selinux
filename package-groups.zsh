@@ -173,11 +173,11 @@ typeset -grA UPSTREAM_BRANCHES=(
 typeset -grA OFFICIAL_BASE_TAGS=(
   coreutils 9.12-3
   dbus-broker 37-3
-  dbus 1.16.4-1
+  dbus 1.16.6-1
   openssh 10.6p2-1
   pam 1.7.3-1
   pambase 20260616-1
-  shadow 4.20.0.arch1-1
+  shadow 4.20.4.arch1-1
   sudo 1.9.17.p2-7
   systemd 262.2-1
   util-linux 2.42.4-1
@@ -186,11 +186,11 @@ typeset -grA OFFICIAL_BASE_TAGS=(
 typeset -grA OFFICIAL_BASE_COMMITS=(
   coreutils 3e1483fe2df9f8ac017c13f2ff109fd66cd1bb57
   dbus-broker 007302346bc4e1bc878b208047f27d86d620f39b
-  dbus 0f91c39d0dfeb42a90ab5405c62f0624ca8166c5
+  dbus 1732ffee29270b5caac2750c524e3198792ddd81
   openssh ad8276d56975259aeff60b0de4a8fcfaf701aedf
   pam 8d366d7b5a846cc26dcbb99c5123ff5413ba81b6
   pambase 18ff110e2b4181d8b84bccdf86525cf2a50ad20d
-  shadow b9fd1505550d16a29861b4a0f6ac2de9a6d51a5a
+  shadow 83d0b6b3f4f1cbac6fc798f27481d3249dda8ac8
   sudo fb9df341ef3afb147bfb143f69639333d132c677
   systemd 9bf08f852e3fb165b385c9bc07de161c24530945
   util-linux 1959b6ecef6b57acd92ca97b783553174b747f6a
